@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+	<meta charset="UTF-8">
+	<link rel="stylesheet" href="style.css">
+	<link rel="icon" href="Assets/favicon.ico" />
+	<title>Contact - Capgemini</title>
+</head>
+
+<body>
+
+	<header>
+		<a href="./index.html"><img src="Assets/Logo.png" alt="Logo" /></a>
+		<a href="./services.html">Services</a>
+		<a href="./join.html">Nous rejoindre</a>
+		<a href="./contact.html"><b>Contact</b></a>
+	</header>
+
+	<main class="ContactPage">
+		<h1>Contact</h1>
+		<form method="post" action="traitement.php" class="Contact">
+			<div>
+				<label for="name">Nom</label>
+				<input type="text" id="name" placeholder="Xavier Dupond" required>
+			</div>
+			<div>
+				<label for="email">Mail</label>
+				<input type="email" id="email" placeholder="xavier.dupond@example.com" required>
+			</div>
+			<div>
+				<label for="object">Objet</label>
+				<input type="text" id="object" placeholder="Ex. Candidature">
+			</div>
+			<div>
+				<label for="content">Contenu</label>
+				<textarea id="content"></textarea>
+			</div>
+			<input type="submit" value="Envoyer">
+		</form>
+		<section>
+			<h3>Plan de l'entreprise</h3>
+			<div>
+				<iframe width="425" height="350"
+					src="https://www.openstreetmap.org/export/embed.html?bbox=5.8033373951911935%2C45.213400358899484%2C5.807816684246063%2C45.21507823772251&amp;layer=mapnik&amp;marker=45.21423930449908%2C5.805577039718628"
+					class="Map"></iframe>
+			</div>
+		</section>
+	</main>
+
+	<footer>
+		<div>
+			<a href="tel:0476399400">+33 4 76 39 94 00</a>
+			<a href="mailto:institu.fr@capgemini.com">institut.fr@capgemini.com</a>
+		</div>
+		<div>
+			<strong>Ceci n'est PAS un site officiel. Nous ne sommes pas affilié avec Capgemini©</strong>
+			Le contenu de ce site est sous licence CC BY-NC-SA 4.0<br>
+			Ce site est compatible avec les normes d'accessibilité WCAG 2.1
+		</div>
+	</footer>
+
+</body>
+
+</html>
